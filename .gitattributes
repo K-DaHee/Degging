@@ -1,0 +1,2 @@
+ai/models/bm_k_kosimcse_roberta_multitask/model.safetensors filter=lfs diff=lfs merge=lfs -text
+crawler/data/소상공인시장진흥공단_상가(상권)정보_서울_202512.csv filter=lfs diff=lfs merge=lfs -text
